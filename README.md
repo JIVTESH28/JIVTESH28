@@ -92,15 +92,15 @@ console.log(`🚀 Neural System Initialized | Status: Pushing Boundaries`);
 | 🏆 **Total Installs** — all releases | **4,804** |
 | 📦 docarmor — since Aug 2, 2026 | 2,092 |
 | 🗃️ docgaurd — before the rename | 2,712 |
-| 📅 Last 30 days | 84 |
+| 📅 Last 30 days | 80 |
 | 📆 Last 7 days | 20 |
 | 🕐 Last 24 hours | 0 |
 
-<sub><b>What counts as an install:</b> a download requested by a package manager such as <code>pip</code> — repeat installs and CI runs included. A further <b>10,834</b> requests came from automated services that clone the entire PyPI index; those are excluded above, since they fetch every release whether or not anyone wants it.</sub>
+<sub><b>What counts as an install:</b> a download requested by a package manager such as <code>pip</code> — repeat installs and CI runs included. A further <b>10,895</b> requests came from automated services that clone the entire PyPI index; those are excluded above, since they fetch every release whether or not anyone wants it.</sub>
 
 <sub><b>Two package names, one project:</b> first published as <code>docgaurd</code> on Jun 2, 2026, then renamed to <code>docarmor</code> on Aug 2, 2026 and republished under a new PyPI account. The retired name kept serving installs until Dec 1, 2026. PyPI records download history per name and cannot merge the two, so the total above sums both.</sub>
 
-<sub>🤖 Auto-updated December 03, 2026 at 03:25 AM IST via GitHub Actions · data through Dec 1, 2026</sub>
+<sub>🤖 Auto-updated December 04, 2026 at 06:52 AM IST via GitHub Actions · data through Dec 2, 2026</sub>
 
 </div>
 
